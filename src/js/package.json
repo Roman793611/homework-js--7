@@ -1,0 +1,17 @@
+{
+    "name": "goit-js-hw-10",
+    "version": "1.0.0",
+    "description": "Homework Handlebars + Parcel",
+    "author": "Roman",
+    "scripts": {
+        "start": "parcel src/index.html",
+        "build": "parcel build src/index.html"
+    },
+    "devDependencies": {
+        "@parcel/transformer-handlebars": "^2.15.4",
+        "parcel": "^2.15.4"
+    },
+    "dependencies": {
+        "handlebars": "^4.7.8"
+    }
+}
